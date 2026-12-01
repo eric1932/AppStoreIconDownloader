@@ -5,16 +5,16 @@ description = "Download App Store app icons at full resolution."
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
-    "httpx[socks]>=0.28.1",
+    "httpx[socks]>=0.29.0",
     "pillow>=13.0.0",
-    "typer>=0.29.2",
+    "typer>=0.29.3",
 ]
 
 [project.scripts]
 appicon = "appicon.cli:app"
 
 [build-system]
-requires = ["uv_build>=0.13.9,<0.14.0"]
+requires = ["uv_build>=0.13.10,<0.14.0"]
 build-backend = "uv_build"
 
 [tool.ruff]
